@@ -60,26 +60,30 @@ DFP online documentation</a>.</p>
 <section id="update-history" class="col-sm-12 col-lg-8">
 <h1><strong>Update History</strong></h1>
 <div class="collapse">
-<input type="checkbox" id="collapse-v-2-1-0" checked aria-hidden="true">
-<label for="collapse-v-2-1-0" aria-hidden="true"><strong>2.1.0 /
-12-June-2026</strong></label>
+<input type="checkbox" id="collapse-v-2-2-0" checked aria-hidden="true">
+<label for="collapse-v-2-2-0" aria-hidden="true"><strong>2.2.0 /
+25-November-2026</strong></label>
 <div>
-<h2 id="second-official-release-of-stm32c5xx-dfp">Second Official
-release of STM32C5xx DFP</h2>
+<h2 id="third-official-release-of-stm32c5xx-dfp">Third Official release
+of STM32C5xx DFP</h2>
 <h3 id="supported-devices">Supported Devices</h3>
 <ul>
 <li>STM32C551xx, STM32C552xx, STM32C562xx devices</li>
 <li>STM32C531xx, STM32C532xx, STM32C542xx devices</li>
 <li>STM32C591xx, STM32C593xx, STM32C5A3xx devices</li>
+<li>STM32C5J1xx, STM32C5K1xx devices</li>
+<li>STM32C5P1xx, STM32C5Q1xx devices</li>
 </ul>
 <h2 id="main-changes">Main Changes</h2>
 <ul>
-<li>Add <code>FDCAN_MULTI_INSTANCE_CONFIG</code> macro</li>
-<li>Add <code>IS_UART_RECEIVER_TIMEOUT_INSTANCE</code> macro</li>
-<li>Add <code>TIM15</code> in
-<code>IS_TIM_ENCODER_INTERFACE_INSTANCE</code> macro</li>
-<li>Update USBCMSIS device headers and SVD files for USB</li>
-<li>Align SVD files with Reference Manual</li>
+<li>Update CMSIS headers for COMP, RCC, OPAMP, XSPIM, RTC, XSPI, DLYB,
+LPTIM, RAMCFG, FLASH, SBS, PKA, ADC, PWR, TIM and ETH</li>
+<li>Update SVD files for CORDIC, ETH, EXTI, LPUART, TIM3, TIM4, XSPIM,
+XSPI and SBS</li>
+<li>Fix <code>HSI_RESET_VALUE</code> to 48 MHz</li>
+<li>Update <code>HSE_VALUE</code> for STM32C5+ 256K devices</li>
+<li>Align flash latency definitions with Reference Manual using
+bitfields instead of values</li>
 </ul>
 <h2 id="contents">Contents</h2>
 <h3 id="cmsis-core-device-files">CMSIS-Core Device Files</h3>
@@ -88,14 +92,17 @@ release of STM32C5xx DFP</h2>
 <li>Device system configuration files</li>
 <li>Device header and System View Description (SVD) files, supporting
 <ul>
-<li><strong>System</strong> : CORTEX, CRS, DBGMCU, DMA, EXTI, FLASH,
-GPIO, ICACHE, IWDG, PWR, RAMCFG, RCC, SBS, WWDG</li>
+<li><strong>System</strong> : CORTEX, CRS, DBGMCU, DMA, ICACHE, IWDG,
+PWR, RCC, SBS, WWDG</li>
 <li><strong>Analog</strong> : ADC, COMP, DAC, OPAMP</li>
 <li><strong>Timers</strong> : LPTIM, RTC, TIM</li>
 <li><strong>Connectivity</strong> : ETH, FDCAN, I2C, I3C, SMARTCARD,
-SMBUS, SPI, UART, LPUART, USART, USB, XSPI(DLYB)</li>
+SMBUS, SPI, UART, LPUART, USART, USB, XSPIM</li>
 <li><strong>Security</strong> : AES, HASH, RNG, PKA, CCB, TAMP</li>
 <li><strong>Computing</strong> : CORDIC, CRC</li>
+<li><strong>Logic Array</strong> : PLAy</li>
+<li><strong>I/O</strong> : GPIO, EXTI</li>
+<li><strong>Memory</strong> : FLASH, RAMCFG , XSPI</li>
 </ul></li>
 <li>Device linker configuration template files</li>
 </ul>
@@ -106,6 +113,8 @@ Development Environment and Tools Support Files</h3>
 on-chip Flash</li>
 <li>System View Description (SVD) files</li>
 <li>Device descriptor files for bus, clock, peripherals and pinout</li>
+<li>Add initial internal flash programming support for STM32C5J1xx,
+STM32C5K1xx devices</li>
 </ul>
 <h2 id="supported-integrated-development-environment-and-compilers">Supported
 Integrated Development Environment and Compilers</h2>
@@ -117,8 +126,7 @@ Integrated Development Environment and Compilers</h2>
 </ul>
 <h2 id="known-limitations">Known Limitations</h2>
 <ul>
-<li><code>PWR_PMCR_SRAM1SO</code> bit-field define is not aligned with
-Reference Manual, will be updated in next release.</li>
+<li>None</li>
 </ul>
 <h2 id="dependencies">Dependencies</h2>
 <ul>
@@ -127,17 +135,26 @@ Reference Manual, will be updated in next release.</li>
 </div>
 </div>
 <div class="collapse">
-<input type="checkbox" id="collapse-v-2-0-0" aria-hidden="true">
-<label for="collapse-v-2-0-0" aria-hidden="true"><strong>2.0.0 /
-13-March-2026</strong></label>
+<input type="checkbox" id="collapse-v-2-1-0" aria-hidden="true">
+<label for="collapse-v-2-1-0" aria-hidden="true"><strong>2.1.0 /
+12-June-2026</strong></label>
 <div>
-<h2 id="first-official-release-of-stm32c5xx-dfp">First Official release
-of STM32C5xx DFP</h2>
+<h2 id="second-official-release-of-stm32c5xx-dfp">Second Official
+release of STM32C5xx DFP</h2>
 <h3 id="supported-devices-1">Supported Devices</h3>
 <ul>
 <li>STM32C551xx, STM32C552xx, STM32C562xx devices</li>
 <li>STM32C531xx, STM32C532xx, STM32C542xx devices</li>
 <li>STM32C591xx, STM32C593xx, STM32C5A3xx devices</li>
+</ul>
+<h2 id="main-changes-1">Main Changes</h2>
+<ul>
+<li>Add <code>FDCAN_MULTI_INSTANCE_CONFIG</code> macro</li>
+<li>Add <code>IS_UART_RECEIVER_TIMEOUT_INSTANCE</code> macro</li>
+<li>Add <code>TIM15</code> in
+<code>IS_TIM_ENCODER_INTERFACE_INSTANCE</code> macro</li>
+<li>Update USBCMSIS device headers and SVD files for USB</li>
+<li>Align SVD files with Reference Manual</li>
 </ul>
 <h2 id="contents-1">Contents</h2>
 <h3 id="cmsis-core-device-files-1">CMSIS-Core Device Files</h3>
@@ -175,9 +192,67 @@ Integrated Development Environment and Compilers</h2>
 </ul>
 <h2 id="known-limitations-1">Known Limitations</h2>
 <ul>
-<li>None</li>
+<li><code>PWR_PMCR_SRAM1SO</code> bit-field define is not aligned with
+Reference Manual, will be updated in next release.</li>
 </ul>
 <h2 id="dependencies-1">Dependencies</h2>
+<ul>
+<li>CMSIS Core V6.3.0</li>
+</ul>
+</div>
+</div>
+<div class="collapse">
+<input type="checkbox" id="collapse-v-2-0-0" aria-hidden="true">
+<label for="collapse-v-2-0-0" aria-hidden="true"><strong>2.0.0 /
+13-March-2026</strong></label>
+<div>
+<h2 id="first-official-release-of-stm32c5xx-dfp">First Official release
+of STM32C5xx DFP</h2>
+<h3 id="supported-devices-2">Supported Devices</h3>
+<ul>
+<li>STM32C551xx, STM32C552xx, STM32C562xx devices</li>
+<li>STM32C531xx, STM32C532xx, STM32C542xx devices</li>
+<li>STM32C591xx, STM32C593xx, STM32C5A3xx devices</li>
+</ul>
+<h2 id="contents-2">Contents</h2>
+<h3 id="cmsis-core-device-files-2">CMSIS-Core Device Files</h3>
+<ul>
+<li>Device C Startup files</li>
+<li>Device system configuration files</li>
+<li>Device header and System View Description (SVD) files, supporting
+<ul>
+<li><strong>System</strong> : CORTEX, CRS, DBGMCU, DMA, EXTI, FLASH,
+GPIO, ICACHE, IWDG, PWR, RAMCFG, RCC, SBS, WWDG</li>
+<li><strong>Analog</strong> : ADC, COMP, DAC, OPAMP</li>
+<li><strong>Timers</strong> : LPTIM, RTC, TIM</li>
+<li><strong>Connectivity</strong> : ETH, FDCAN, I2C, I3C, SMARTCARD,
+SMBUS, SPI, UART, LPUART, USART, USB, XSPI(DLYB)</li>
+<li><strong>Security</strong> : AES, HASH, RNG, PKA, CCB, TAMP</li>
+<li><strong>Computing</strong> : CORDIC, CRC</li>
+</ul></li>
+<li>Device linker configuration template files</li>
+</ul>
+<h3 id="integrated-development-environment-and-tools-support-files-2">Integrated
+Development Environment and Tools Support Files</h3>
+<ul>
+<li>Flash Programming Algorithms for erasing and downloading code into
+on-chip Flash</li>
+<li>System View Description (SVD) files</li>
+<li>Device descriptor files for bus, clock, peripherals and pinout</li>
+</ul>
+<h2 id="supported-integrated-development-environment-and-compilers-2">Supported
+Integrated Development Environment and Compilers</h2>
+<ul>
+<li>IAR Embedded Workbench for ARM (EWARM) toolchain V9.60.3 + ST-LINK
+(Patch available in <code>IDEs_patches/EWARM</code>)</li>
+<li>MDK-ARM Keil uVision V5.42</li>
+<li>STM32CubeIDE for Visual Studio Code (GCC13 compiler)</li>
+</ul>
+<h2 id="known-limitations-2">Known Limitations</h2>
+<ul>
+<li>None</li>
+</ul>
+<h2 id="dependencies-2">Dependencies</h2>
 <ul>
 <li>CMSIS Core V6.3.0</li>
 </ul>
